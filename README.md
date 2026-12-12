@@ -1,32 +1,41 @@
-# React + TypeScript + Vite
+# Morning Brew — Coffee Shop Website Concept
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A responsive coffee-shop website concept built with React and Vite. The page presents a branded café experience with a hero section, story/about section, featured drinks, gallery, customer reviews, shop location, contact section, and footer.
 
-Currently, two official plugins are available:
+**Live demo:** https://morning-brew-flax.vercel.app/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Tech stack
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+- Framer Motion
+- Lucide React
 
-## React Compiler
+## Features
+- Single-page layout with section navigation
+- Hero and brand-story sections
+- Featured menu cards with sample drinks and prices
+- Brand highlights, gallery, and review sections
+- Location and contact presentation
+- Motion effects and responsive styling
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Run locally
 
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+```bash
+npm install
+npm run dev
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+Create a production build:
+
+```bash
+npm run build
+npm run preview
+```
+
+## Project note
+This repository is a frontend portfolio/demo concept. The café details, menu prices, address, opening hours, and contact information displayed in the UI are sample presentation content and should not be treated as verified details for a real business.
+
+## Author
+Parintakorn — https://github.com/parintakorn
